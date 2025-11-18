@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "thunderbird-android-notes"
+version = "0.1.0"
+description = "Generate release notes for Thunderbird Android b1 release"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Corey Bryant", email = "corey@thunderbird.net"},
+]
+dependencies = [
+    "requests>=2.25.0",
+]
+
+[project.scripts]
+generate-android-b1-notes = "thunderbird_android_notes.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/thunderbird_android_notes"]
