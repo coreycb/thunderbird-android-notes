@@ -4,16 +4,16 @@ Generate a starting point for Thunderbird Android b1 release nots.
 
 ## Installation
 
-Install using pipx:
+Install using [uv](https://docs.astral.sh/uv/):
 
 ```bash
-pipx install .
+uv tool install .
 ```
 
 Or install from the repository:
 
 ```bash
-pipx install git+https://github.com/coreycb/thunderbird-android-notes.git
+uv tool install git+https://github.com/coreycb/thunderbird-android-notes.git
 ```
 
 ## Usage
@@ -34,12 +34,4 @@ For example:
 
 ```bash
 generate-android-b1-notes 42
-```
-
-## Development
-
-Install in editable mode with dev dependencies:
-
-```bash
-pip install -e ".[dev]"
 ```
